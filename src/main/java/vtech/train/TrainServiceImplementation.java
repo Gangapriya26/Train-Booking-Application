@@ -35,8 +35,9 @@ public class TrainServiceImplementation implements TrainServices {
 		existingtrain.setTrainName(train.getTrainName());
 		existingtrain.setSource(train.getSource());
 		existingtrain.setDestination(train.getDestination());
-		existingtrain.setDepDate(train.getDepDate());
-		return existingtrain;
+		existingtrain.setStartTime(train.getStartTime());
+		repo.save(existingtrain);
+		return train;
 	}
 
 	@Override

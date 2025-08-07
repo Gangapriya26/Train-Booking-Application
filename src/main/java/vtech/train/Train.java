@@ -1,6 +1,6 @@
 package vtech.train;
 
-import java.time.LocalDate;
+import java.time.LocalTime;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -15,7 +15,7 @@ public class Train {
 	private long trainId;
 	
 	private String trainName;
-	private LocalDate  depDate;
+	private LocalTime  startTime;
 	private String source;
 	private String destination;
 	public long getTrainId() {
@@ -30,11 +30,11 @@ public class Train {
 	public void setTrainName(String trainName) {
 		this.trainName = trainName;
 	}
-	public LocalDate getDepDate() {
-		return depDate;
+	public LocalTime getStartTime() {
+		return startTime;
 	}
-	public void setDepDate(LocalDate depDate) {
-		this.depDate = depDate;
+	public void setStartTime(LocalTime startTime) {
+		this.startTime = startTime;
 	}
 	public String getSource() {
 		return source;
@@ -48,8 +48,6 @@ public class Train {
 	public void setDestination(String destination) {
 		this.destination = destination;
 	}
-
 	
 	
-
 }
